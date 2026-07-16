@@ -1,0 +1,11 @@
+t = (10,20,30)
+print(t[0])
+print(t[-1])
+print(t[1:])
+
+print(len(t))
+num = (1,2,2,2,3)
+print(num.count(2))
+print(num.index(2))
+arr = ('d',1,2,2,3)
+print(arr)
